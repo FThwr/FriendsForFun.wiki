@@ -7,6 +7,8 @@
 <tbody> 
 <tr> 
 <td>1</td> <td>Nutzer</td> <td>kann einen neuen Account anlegen</td><td></td> <td>Username, E-Mail-Adresse, Geburtsdatum, Geschlecht, (Aktiv)</td>
+<tr> 
+</tr> 
 <td>2</td> <td>Nutzer</td> <td>kann einen neuen Account anlegen</td><td></td> <td>Username, E-Mail-Adresse, Geburtsdatum, Geschlecht, (Aktiv)</td>
 </tr> 
 </tbody> 
