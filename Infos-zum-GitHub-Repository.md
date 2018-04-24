@@ -1,0 +1,1 @@
+Die Dateien ".classpath" und "persistence.xml" sind nicht im Repository abgelegt, weil die Dateien benutzerdefinierte Daten enthalten. 
